@@ -1,0 +1,265 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container > header {
+    background-image: url('https://i.pinimg.com/1200x/fb/94/6c/fb946ca1addb14b5b2664b42d63459c9.jpg');
+    padding: 170px;
+    text-align: center;
+    box-shadow: 0 0 10px #000;
+    background-size: cover;
+    background-position: 8px -500px; /* di chuyển ảnh */
+}
+
+h1 {
+    color: #c9bc73;
+    text-align: center;
+}
+.email {
+    color: #de2323;
+    font-size: 24px;
+    padding: 10px 25px;
+    background: rgb(66, 210, 66);
+    border-radius: 12px;
+    margin: 15px auto;
+    width: fit-content;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: rgb(219, 30, 30);
+    text-decoration: none;
+    font-weight: bold;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: orangered;
+    background-color: yellow;
+}
+
+.page {
+    padding: 15px;
+    background: rgb(18, 221, 248);
+    border-radius: 8px;
+    box-shadow: 0 0 10px #000;
+    margin-bottom: 20px;
+}
+
+.column {
+    width: 28%;
+    float: left;
+    margin: 1%;
+}
+
+.sanPham {
+    border-radius: 10px;
+    box-shadow: 0 0 8px gray;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    background: white;
+}
+
+.sanPham .ten {
+    font-size: larger;
+    font-weight: bold;
+    color: blue;
+}
+
+.sanPham .anh {
+    width: 50%;
+}
+
+.sanPham .gia {
+    color: red;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.sanPham .gia del {
+    color: gray;
+}
+
+.clear {
+    clear: both;
+}
+
+.timKiem>button {
+    padding: 4px 8px;
+    margin-left: 5px;
+    border: none;
+    background: #ff4040;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+    width: 5%;
+}
+
+footer {
+    background: red;
+    color: white;
+    padding: 0 15px;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.2);
+}
+
+.gioiThieu {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.gioiThieu h3 {
+    color: #d32f2f;
+}
+
+.gioiThieu ul {
+    line-height: 1.8;
+}
+
+.intro-img {
+    width: 60%;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.dichVu {
+    margin-top: 20px;
+}
+
+.the-dichVu {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.the-dichVu h3 {
+    margin: 0 0 10px;
+    color: #c62828;
+}
+
+.contact-box, .info-box {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.lienHe h2 {
+    margin-bottom: 15px;
+    color: #c62828;
+}
+
+.thongTinLienHe h2 {
+    margin-bottom: 15px;
+    color: #c62828;
+}
+
+.lienHe form {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+.lienHe textarea {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.lienHe input {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.lienHe button {
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    background: crimson;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.lienHe button:hover {
+    background: orangered;
+}
+
+.hoTro {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.yeuCauHoTro h2 {
+    color: #c62828;
+    margin-bottom: 15px;
+}
+
+.cauHoi p {
+    margin: 5px 0;
+}
+
+.hoTro-nguoiDung {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.hoTro-nguoiDung textarea {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.hoTro-nguoiDung input {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.hoTro-nguoiDung button {
+    padding: 10px;
+    background: crimson;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hoTro-nguoiDung button:hover {
+    background: orangered;
+}
+
+span {
+    font-weight: bold;
+}
